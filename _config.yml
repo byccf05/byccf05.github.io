@@ -6,7 +6,7 @@
 # feature for the data you need to update frequently.
 #
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+# 'bundle exec jekyll serve'. If you deploy via GitHub Pages, restart the build process after changes.
 
 # Site settings
 # These are used to personalize your new site. If you look in the HTML files,
@@ -19,6 +19,8 @@ description: HKU Accounting and Finance Student | Interested in Accounting Analy
 github_username: byccf05
 minimal_mistakes_skin: default
 search: true
+search_full_content: true
+search_provider: lunr
 
 # Build settings
 markdown: kramdown
@@ -27,7 +29,7 @@ remote_theme: mmistakes/minimal-mistakes
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: # https://en.wikipedia.org/wiki/List_of_Tags-and-screens/
 
 include:
   - _pages
