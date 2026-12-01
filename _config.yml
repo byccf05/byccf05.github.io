@@ -16,10 +16,9 @@
 title: Brian Chung
 email: cfchung.work@gmail.com
 description: HKU Accounting and Finance Student | Interested in Accounting Analytics and Financial Reporting
-Linkedin_username: Brian Chung
 github_username: byccf05
 minimal_mistakes_skin: default
-search: false
+search: true
 
 # Build settings
 markdown: kramdown
@@ -57,7 +56,7 @@ plugins:
 author:
   name   : "Chung Chi Fung"
   avatar : "/assets/images/Application photo x 1.JPG"
-  bio    : HKU Accounting and Finance Student | Interested in Accounting Analytics and Financial Reporting
+  bio    : "HKU Accounting and Finance Student | Interested in Accounting Analytics and Financial Reporting"
   links:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
