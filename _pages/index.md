@@ -2,6 +2,7 @@
 layout: single
 author_profile: true
 title: "About"
+search: true
 permalink: /
 ---
 
