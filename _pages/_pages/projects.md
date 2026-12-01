@@ -2,7 +2,7 @@
 title: "Projects"
 permalink: /projects/
 ---
-
+# Project 1
 ## ICW Restatements, Earnings Management and Analysts' Forecast Error
 
 ### Research Question
@@ -36,3 +36,14 @@ The analysis uses U.S. public company data obtained through WRDS, combining info
 **GitHub Repository**
 
 [Source Code](https://github.com/byccf05/ICW-Restatements-Earnings-management-and-Analysts-Forecast-Error)
+
+# Project 2
+### Main findings
+- The stock market typically rises both before and immediately after midterm elections, with the strongest gains occurring in the 30 days leading up to Election Day.
+
+**Live Report**
+
+[View Project](https://byccf05.github.io/Stock-Market-after-Elections/)
+
+**GitHub Repository**
+[Source Code](https://github.com/byccf05/Stock-Market-after-Elections)
