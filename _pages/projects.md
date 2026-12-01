@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 permalink: /projects/
-layout: single
+layout: home
 author_profile: true
 search: true
 Keywords: ICW, earnings management, analysts' forecast error, elections, stock market.
