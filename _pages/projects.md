@@ -30,6 +30,8 @@ The analysis uses U.S. public company data obtained through WRDS, combining info
 - Internal control weaknesses increase analyst forecast error and forecast dispersion.
 - Larger restatements are associated with higher earnings management but have limited impact on analyst forecasts.
 - Internal control weaknesses provide stronger signals of reporting quality than restatement history.
+- Found that a 1-SD increase in material weaknesses raises absolute discretionary accruals by 14.5% of the mean (diminishing after ~5 weaknesses) and significantly increases analyst forecast error and dispersion, while restatement magnitude drives higher accruals linearly
+
 
 ### Links
 
