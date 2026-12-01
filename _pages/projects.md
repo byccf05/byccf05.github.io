@@ -5,6 +5,7 @@ permalink: /projects/
 layout: single
 author_profile: true
 Keywords: ICW, earnings management, analysts' forecast error, elections, stock market.
+search: true
 ---
 # Project 1
 ## ICW Restatements, Earnings Management and Analysts' Forecast Error
