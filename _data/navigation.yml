@@ -4,3 +4,6 @@ main:
 
   - title: "Projects"
     url: /projects/
+
+  - title: "Search"
+    url: /search/
