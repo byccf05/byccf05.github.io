@@ -3,7 +3,6 @@ title: "Experience"
 permalink: /experience/
 ---
 
-# Experience
 
 ## BDO Limited | Assurance Intern
 *June 2026 – August 2026*
