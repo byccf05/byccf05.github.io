@@ -1,8 +1,28 @@
 ---
-permalink: /about/
-title: "About"
+title: "About Me"
+permalink: /
+author_profile: true
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+## Experience
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+### BDO Limited | Assurance Intern
+*June 2026 – August 2026*
+
+- Performed audit testing procedures including existence, completeness, cut-off and cash & bank testing.
+- Participated in a 3-week on-site audit engagement in Beijing.
+- Communicated with clients in Mandarin and prepared audit documentation.
+
+## Projects
+
+### ICW Restatements, Earnings Management and Analysts' Forecast Error
+
+This project investigates whether internal control weaknesses and financial restatements are associated with earnings management and analyst forecast accuracy.
+
+**Live Report**
+
+[Project Website](https://byccf05.github.io/ICW-Restatements-Earnings-management-and-Analysts-Forecast-Error/)
+
+**Repository**
+
+[GitHub Repository](https://github.com/byccf05/ICW-Restatements-Earnings-management-and-Analysts-Forecast-Error)
