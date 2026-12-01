@@ -41,6 +41,12 @@ The analysis uses U.S. public company data obtained through WRDS, combining info
 ### Main findings
 - The stock market typically rises both before and immediately after midterm elections, with the strongest gains occurring in the 30 days leading up to Election Day.
 
+### Data Source
+GSPC from Yahoo Finance
+### Methods
+Plotting, Data Manipulation
+
+
 **Live Report**
 
 [View Project](https://byccf05.github.io/Stock-Market-after-Elections/)
