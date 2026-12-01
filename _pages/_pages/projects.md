@@ -3,8 +3,6 @@ title: "Projects"
 permalink: /projects/
 ---
 
-# Projects
-
 ## ICW Restatements, Earnings Management and Analysts' Forecast Error
 
 ### Research Question
