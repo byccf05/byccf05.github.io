@@ -3,7 +3,7 @@ title: "About Me"
 permalink: /
 author_profile: true
 ---
-
+I am an Accounting and Finance student at The University of Hong Kong, with interests in Accounting Analytics, Financial Reporting, and Corporate Finance.
 ## Experience
 
 ### BDO Limited | Assurance Intern
