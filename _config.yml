@@ -15,12 +15,9 @@
 # in the templates via {{ site.myvariable }}.
 title: MM
 email:
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-twitter_username: username
-github_username: username
+description: HKU Accounting and Finance Student | Assurance Intern at BDO | Interested in Accounting Analytics and Financial Reporting
+Linkedin_username: Brian Chung
+github_username: byccf05
 minimal_mistakes_skin: default
 search: true
 
