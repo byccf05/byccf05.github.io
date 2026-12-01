@@ -19,7 +19,7 @@ I am an Accounting and Finance student at The University of Hong Kong, with inte
 
 ## Projects
 
-### ICW Restatements, Earnings Management and Analysts' Forecast Error
+### [ICW Restatements, Earnings Management and Analysts' Forecast Error](https://byccf05.github.io/ICW-Restatements-Earnings-management-and-Analysts-Forecast-Error/)
 
 This project investigates whether internal control weaknesses and financial restatements are associated with earnings management and analyst forecast accuracy.
 
@@ -31,7 +31,7 @@ This project investigates whether internal control weaknesses and financial rest
 
 [GitHub Repository](https://github.com/byccf05/ICW-Restatements-Earnings-management-and-Analysts-Forecast-Error)
 
-### Stock Market after Elections
+### [Stock Market after Elections](https://byccf05.github.io/Stock-Market-after-Elections/)
 
 This project examines stock market performance around election outcomes.
 
